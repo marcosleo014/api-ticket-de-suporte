@@ -1,11 +1,13 @@
-import http, { request } from 'node:http';
+import http from 'node:http';
 
 import { jsonHandler } from './middlewares/jsonHandler.js';
+import { routeHandler } from './middlewares/routeHandler.js';
 
 const PORT = 3333;
 
 http.createServer(async (request, response) => {
     await jsonHandler(request, response);
+    routeHandler(request, response);
 })
 .listen(PORT);
 

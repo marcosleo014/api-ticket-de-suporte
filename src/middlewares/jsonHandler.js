@@ -10,7 +10,6 @@ export async function jsonHandler(request, response) {
         request.body = JSON.parse(bodyString);
     } catch (error) {
         request.body = null;
-        console.log(error);
     };
 
     response.setHeader("Content-Type", "application/json");
