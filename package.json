@@ -1,0 +1,20 @@
+{
+  "name": "api-de-ticket-de-suporte",
+  "version": "1.0.0",
+  "description": "API de tickets de suporte desenvolvida durante o curso Full Stack da Rocketseat, no módulo Fundamentos do Node.js. Permite criar tickets de suporte técnico, listar tickets (com filtro por status), atualizar suas informações e alterar o status de um ticket para fechado.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcosleo014/api-ticket-de-suporte.git"
+  },
+  "author": "Marcos Leonan",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/marcosleo014/api-ticket-de-suporte/issues"
+  },
+  "homepage": "https://github.com/marcosleo014/api-ticket-de-suporte#readme"
+}
