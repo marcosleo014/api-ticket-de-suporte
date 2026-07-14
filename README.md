@@ -22,6 +22,20 @@ Esta API permite gerenciar ticket de suporte técnico, permitindo criar um ticke
 - File System (fs)
 - JSON como persistência de dados
 
+## Aprendizados
+
+Projeto desenvolvido para praticar conceitos fundamentais de Node.js, como:
+
+- Criação de servidores HTTP
+- Rotas
+- Métodos HTTP
+- Persistência de dados em JSON
+- Manipulação de arquivos com `fs`
+- Streams
+- CRUD
+- Query Parameters
+- Route Parameters
+
 ## Estrutura da API
 
 | Método | Rota | Descrição |
@@ -30,6 +44,7 @@ Esta API permite gerenciar ticket de suporte técnico, permitindo criar um ticke
 | GET | `/tickets` | Listar tickets |
 | PUT | `/tickets/:id` | Atualizar um ticket |
 | PATCH | `/tickets/:id/close` | Fechar um ticket |
+| DELETE | `/tickets/:id` | Excluir um ticket |
 
 ## Rotas da API
 
@@ -116,17 +131,3 @@ Exclui um ticket específico.
 | Parâmetro | Tipo | Obrigatório | Descrição |
 |-----------|------|:-----------:|-----------|
 | `id` | UUID | sim | ID do ticket. |
-
-## Aprendizados
-
-Projeto desenvolvido para praticar conceitos fundamentais de Node.js, como:
-
-- Criação de servidores HTTP
-- Rotas
-- Métodos HTTP
-- Persistência de dados em JSON
-- Manipulação de arquivos com `fs`
-- Streams
-- CRUD
-- Query Parameters
-- Route Parameters
