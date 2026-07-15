@@ -42,7 +42,7 @@ Projeto desenvolvido para praticar conceitos fundamentais de Node.js, como:
 |--------|------|-----------|
 | POST | `/tickets` | Criar um ticket |
 | GET | `/tickets` | Listar tickets |
-| PUT | `/tickets/:id` | Atualizar um ticket |
+| PATCH | `/tickets/:id` | Atualizar um ticket |
 | PATCH | `/tickets/:id/close` | Fechar um ticket |
 | DELETE | `/tickets/:id` | Excluir um ticket |
 
@@ -84,7 +84,7 @@ Retorna uma lista de todos os tickets de suporte.
 
 Atualiza as informações de um ticket específico.
 
-- **Método:** `PUT`
+- **Método:** `PATCH`
 - **URL:** `/tickets/:id`
 
 **Parâmetros de rota**
