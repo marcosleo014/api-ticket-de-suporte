@@ -1,4 +1,4 @@
-export function listTickets() {
+export function listTickets({request, response, database}) {
 
     return response.end();
 };

@@ -1,0 +1,26 @@
+import fs from 'node:fs/promises';
+
+const DATABASE_PATH = new URL('./db.json', import.meta.url);
+
+export class Database {
+    #database;
+
+    constructor(database) {
+        this.#database = database;
+    };
+
+    static async create() {
+        try {
+            const data = await fs.readFile(DATABASE_PATH, 'utf-8');
+            return new Database(JSON.parse(data));
+        } catch (error) {
+            console.log('Erro de conexão com o banco de dados:\n', error);
+        };
+    };
+
+    #persist() {
+        fs.writeFile(DATABASE_PATH, JSON.stringify(this.#database));
+    };
+
+
+};
