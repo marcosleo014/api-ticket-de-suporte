@@ -3,5 +3,15 @@ export function deleteTicket({request, response, database}) {
 
     const ticketRemoved = database.delete('tickets', id);
 
-    return response.end(JSON.stringify(ticketRemoved));
+    if (!ticketRemoved) {
+        response.writeHead(404, {
+            'Contente-Type': 'application/json'
+        });
+        return response.end(JSON.stringify({
+            'message': 'Ticket não encontrado'
+        }));
+    };
+
+    response.writeHead(204);
+    return response.end();
 };
