@@ -30,4 +30,38 @@ export class Database {
         };
         this.#persist();
     };
+
+    select(table) {
+        const data = this.#database[table];
+        return data ?? null;
+    };
+
+    update(table, id, dataUpdate) {
+        const data = this.#database[table].find(data => {
+            return data.id === id;
+        });
+        if (!data) {
+            return null;
+        };
+        Object.assign(data, dataUpdate);
+        this.#persist();
+
+        return data;
+    };
+
+    delete(table, id) {
+        const dataRemoved = this.#database[table].find(data => {
+            return data.id === id;
+        });
+        if (!dataRemoved) {
+            return null;
+        }
+        this.#database[table] = this.#database[table].filter(data => {
+            return data.id !== id;
+        });
+        this.#persist();
+
+        return dataRemoved;
+    };
+
 };

@@ -1,4 +1,11 @@
 export function updateTicket({request, response, database}) {
+    const dataUpdate = {
+        ...request.body,
+        updated_at: new Date()
+    };
+    const { id } = request.params;
 
-    return response.end();
+    const ticketUpdate = database.update('tickets', id, dataUpdate);
+
+    return response.end(JSON.stringify(ticketUpdate));
 };

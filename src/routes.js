@@ -20,7 +20,7 @@ export const routes = [
     },
     {
         // Atualizar um ticket
-        method: 'PUT',
+        method: 'PATCH',
         path: '/tickets/:id',
         controller: updateTicket
     },
