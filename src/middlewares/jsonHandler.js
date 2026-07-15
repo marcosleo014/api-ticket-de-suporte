@@ -7,10 +7,10 @@ export async function jsonHandler(request, response) {
 
     try {
         const bodyString = Buffer.concat(buffers).toString();
-        request.body = JSON.parse(bodyString);
+        request.body = bodyString ? JSON.parse(bodyString) : null;
     } catch (error) {
+        console.log('Falha no processamento do corpo da requisição:\n', error);
         request.body = null;
     };
-
     response.setHeader("Content-Type", "application/json");
 };

@@ -7,7 +7,7 @@ const PORT = 3333;
 
 http.createServer(async (request, response) => {
     await jsonHandler(request, response);
-    routeHandler(request, response);
+    await routeHandler(request, response);
 })
 .listen(PORT);
 

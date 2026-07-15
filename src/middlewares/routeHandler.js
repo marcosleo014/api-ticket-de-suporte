@@ -1,5 +1,5 @@
 import { routes } from '../routes.js';
-import { extractQueryParams, extractRouteParams } from '../utils/parseUrl.js';
+import { extractQueryParams, extractRouteParams } from '../utils/parserUrl.js';
 
 export function routeHandler(request, response) {
     const [path, queryString] = request.url.split('?');
