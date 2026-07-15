@@ -12,5 +12,4 @@ export async function jsonHandler(request, response) {
         console.log('Falha no processamento do corpo da requisição:\n', error);
         request.body = null;
     };
-    response.setHeader("Content-Type", "application/json");
 };
