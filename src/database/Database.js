@@ -36,4 +36,17 @@ export class Database {
         return data ?? null;
     };
 
+    update(table, id, dataUpdate) {
+        const data = this.#database[table].find(data => {
+            return data.id === id;
+        });
+        if (!data) {
+            return null;
+        };
+        Object.assign(data, dataUpdate);
+        this.#persist();
+
+        return data;
+    };
+
 };
