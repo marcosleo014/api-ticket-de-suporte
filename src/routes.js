@@ -27,7 +27,7 @@ export const routes = [
     {
         // Fechar um ticket
         method: 'PATCH',
-        path: '/tickets/:id/close',
+        path: '/tickets/:id/status',
         controller: closeTicket
     },
     {
